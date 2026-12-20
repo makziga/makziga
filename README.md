@@ -33,7 +33,7 @@ i.%@|.:+g@k-.jk..kj.-k@g+:.|@%.i
 
 <p align="center"><strong>Outside of work</strong></p>
 <p align="center">I make music, compete in hackathons and help organize Google&nbsp;DevFest&nbsp;BiH.</p>
-<p align="center"><a href="https://www.linkedin.com/in/mak-%C5%BEiga-089153254/">Find me on LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/makziga/">Find me on LinkedIn</a></p>
 </td></tr>
 </table>
 
