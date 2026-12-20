@@ -1,37 +1,42 @@
-```
-                 .:--=+%@@@@%+.
-            .+#@@@@@@@@@@@@@@@@%=
-          =%@@@@@%#%%@@@@@%#@@@@@#.
-        .#@@@@@@%#@@@@@%#%@@@@@@@%:
-       +@@@@@@@@@@@@@#*=::=*%@@@@@@:
-      :@@@@@@@@@@@%+-:..   .:+%@@@@@+          $ whoami
-       #@@@@@@@@@@#+-:..    ..:%@@@@%          Mak Žiga
-       .%@@@@@@@%#=-:::....::-=#@@@%:          Sarajevo, Bosnia & Herzegovina
-        *@@@@@@#+--+**###+:-+###%#*.
-        =#%@@@%===+========+==+====+
-        :+:+#@+:. |:.-*#-.:|  |.*#.|
-         +::=%+-:..\______/:  :\__/            $ cat now.txt
-         .#=-=*=::..   .:-:  .: .-:            Building SynthMind
-           %@@#=-:...   :+==++:..=:            Recording music
-            +@%*=-:..::-=---===-:=.            Organizing DevFest BiH
-             :##*+=-:. :--===-..-:
-               =%#*++=-:..   .:=+
-               +*###*+++=--=+*#%#.
-             :%+-=+**#%%%%%%%*-=@@@#:
-           -@@@+-:---=++*++=-::=@@@@@@%+.
-        :*@@@@#=--:::---=--:..:#@@@@@@@@@@
-    :+#@@@@@@@%*=-::..:...::=*%@@@@@@@@@@@
-+#@@@@@@@@@@@@@@@%#*++==++#@@@@@@@@@@@@@@@
-```
+<table align="left">
+<tr><td height="407"><pre>         .:kg@%ggkljii:.
+     .ig%@@@@@@@%%g@@@@@gj:.
+   .l%@@@%g%@@@@@gij%@@@@@@@k:
+  jgg%%gkg%@@%g@@gg%g@@@@@@@@@k
+ l@%g%gg@@@g@@@@@@@@@@@@%@@@@@@i
+l@@g%@@@%@@%@@@@@@@@@@g@%@@@@@@@
+g@@@%g%@@%g@@gll%@gl%gkk@@@@@@@%
+%@@@@@ij@klg@j:!k@;ikk;il%@@@@@j
+.g@@g:.:||:li:. 'i'.:..::|g@@@%
+ :%@:.ijk%gkki:..:ikgggkji:;@@!
+.:*@@@%gggggg%@@@@%gggggg%@@@*:
+i.%@|.:+g@k-.jk..kj.-k@g+:.|@%.i
+|::%l.::''::.%:..:%.::''::.l%::|
+ l..kg:....:k!.. .!k:....:gk..l
+ :l..:!====!;j!::!j;!====!:..k.
+  'i..;:....::;ii;::....:;..g'
+    i;:..:::-==+++==-:::..;i
+     i!;....::-----::....;i
+      !li::....   ....::il
+       'lki!::......::!ik'
+           :ikggggggki:</pre></td></tr>
+</table>
 
-### [SynthMind](https://github.com/makziga/synthmind-showcase)
+<table align="center">
+<tr><td width="360" height="407" valign="middle" align="center">
+<h2 align="center">Mak Žiga</h2>
+<p align="center">Head of Applied AI · Sarajevo, BiH</p>
 
-I built a Mac app where I can literally tell Claude Code to ask Codex for a second opinion. I use it every day to run both of them alongside Gemini.
+<h3 align="center"><a href="https://github.com/makziga/synthmind-showcase">SynthMind</a></h3>
+<p align="center">I built a Mac app for Claude Code, Codex and Gemini. I can literally tell one agent to ask another for a second opinion.</p>
+<p align="center"><a href="https://github.com/makziga/synthmind-showcase#walkthrough">35-second walkthrough</a> &nbsp;·&nbsp; <a href="https://github.com/makziga/synthmind-showcase#how-it-works">Screenshots</a></p>
 
-[Watch the 35-second walkthrough](https://github.com/makziga/synthmind-showcase#walkthrough) · [View the app screenshots](https://github.com/makziga/synthmind-showcase#how-it-works)
+<p align="center"><strong>Outside of work</strong></p>
+<p align="center">I make music, compete in hackathons and help organize Google&nbsp;DevFest&nbsp;BiH.</p>
+<p align="center"><a href="https://www.linkedin.com/in/mak-%C5%BEiga-089153254/">Find me on LinkedIn</a></p>
+</td></tr>
+</table>
 
-I spend a lot of time trying to figure out if I've actually reached the limits of a model or if I'm just bad at using it.
 
-You can usually find me at a hackathon or helping organize Google DevFest Bosnia & Herzegovina.
-
-[Find me on LinkedIn](https://www.linkedin.com/in/mak-%C5%BEiga-089153254/)
+<br clear="all">
+<p align="center"><em>How do I know when I've reached the limits of a model or when I'm just bad at using it?</em></p>
