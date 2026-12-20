@@ -1,15 +1,15 @@
-## Hey, I'm Mak Žiga
+# Mak Žiga
 
-I'm based in Sarajevo, Bosnia and Herzegovina. As Founding Head of Applied AI at Synthweave, I build tools that turn creative briefs into images and videos for ads.
+**Founding Head of Applied AI at Synthweave** · ex-Anthropic Red Team · Google DevFest Bosnia & Herzegovina Organizer
 
-I also make music, compete in hackathons and help organize Google DevFest Bosnia & Herzegovina.
+I build AI systems for creative production. At Synthweave, I work on everything that happens between getting a brief and having a finished ad, from figuring out which ideas to try to generating the visuals, voiceovers and final edits.
 
-### Why I built SynthMind
+One of my favorite discoveries was that some of the ad styles I thought I’d need a video model for could be built entirely in code. That changes the economics pretty quickly when you want 100 variations of the same ad.
 
-I wanted to be able to type “ask Codex what it thinks” in Claude Code and have it actually ask Codex. I ended up building [**SynthMind**](https://github.com/makziga/synthmind-showcase), the desktop app I now use every day to work with multiple AI agents.
+I spend a lot of time testing where that line is. Which parts should be generated? Which ones should be rendered in code? How do you catch a bad result early enough that you don’t spend money finishing it?
 
-[![Watch the one-minute SynthMind film](https://makziga.github.io/synthmind-showcase/cover.png)](https://makziga.github.io/synthmind-showcase/)
+I’m based in Sarajevo, Bosnia and Herzegovina. I’ve placed in multiple hackathons, mostly competing solo, and was part of the organizing team behind the Adria Tech Arena Sarajevo Hackathon.
 
-The fun part is that I used SynthMind to make the film about SynthMind. I gave five agents the same brief. The third cut, *Continuum*, became the one you see here.
+[**SynthMind**](https://github.com/makziga/synthmind-showcase) is the desktop app I built to let Claude Code, Codex and Gemini work together across my projects. [Watch the 60-second demo ↗](https://makziga.github.io/synthmind-showcase/)
 
-[Watch the film](https://makziga.github.io/synthmind-showcase/) · [How it works](https://github.com/makziga/synthmind-showcase#how-it-works) · [Why it's closed source](https://github.com/makziga/synthmind-showcase#why-its-closed-source) · [LinkedIn](https://www.linkedin.com/in/makziga/)
+[LinkedIn](https://www.linkedin.com/in/makziga/)
